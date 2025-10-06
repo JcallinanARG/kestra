@@ -54,4 +54,4 @@ jobs:
 
       # Gradle dependency
       - name: Java - Gradle dependency graph
-        uses: gradle/actions/dependency-submission@v4
+        uses: gradle/actions/dependency-submission@v5
