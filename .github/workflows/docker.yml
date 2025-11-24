@@ -30,7 +30,7 @@ jobs:
       plugins: ${{ steps.plugins.outputs.plugins }}
     steps:
       # Checkout
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       # Get Plugins List
       - name: Get Plugins List
@@ -54,7 +54,7 @@ jobs:
             packages: python3 python3-venv python-is-python3 python3-pip nodejs npm curl zip unzip jattach
             python-libs: kestra
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       # Vars
       - name: Set image name
